@@ -21,7 +21,7 @@ The aim of this project is to apply various machine learning models to the given
 - **Environment**: Jupyter Notebook
 
 ## Dataset
-The dataset used in this project contains health-related features such as age, sex, cholesterol levels, and other medical indicators. The target variable indicates the presence or absence of heart disease.
+The dataset used in this project contains health-related. The target variable indicates the presence or absence of a disease.
 
 ## Data Processing Steps
 1. **Loading the Dataset**: The dataset is loaded using Pandas.
